@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exposición Académica - BSC y KPIs</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f8ff;
+      color: #003366;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    nav {
+      background-color: #0055a5;
+      display: flex;
+      justify-content: center;
+      padding: 0.5rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .card {
+      background-color: #e6f0ff;
+      border-left: 5px solid #0055a5;
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Balanced Scorecard y KPIs en la Seguridad de la Información Contable</h1>
+    <p>Exposición Académica - Contaduría Pública</p>
+  </header>
+
+  <nav>
+    <a href="#introduccion">Introducción</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#estructura">Estructura BSC</a>
+    <a href="#actividades">Actividades</a>
+  </nav>
+
+  <section id="introduccion">
+    <div class="card">
+      <h2>Introducción</h2>
+      <p>Exploramos cómo el Balanced Scorecard transforma la contabilidad tradicional en una herramienta estratégica que protege los activos de información contable.</p>
+    </div>
+  </section>
+
+  <section id="objetivos">
+    <div class="card">
+      <h2>Objetivos del Módulo</h2>
+      <ul>
+        <li>Analizar el BSC como herramienta estratégica.</li>
+        <li>Diseñar KPIs alineados a la seguridad contable.</li>
+        <li>Aplicar el modelo en entornos reales con herramientas digitales.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="estructura">
+    <div class="card">
+      <h2>Estructura del BSC</h2>
+      <p>El modelo se compone de cuatro perspectivas: Aprendizaje, Procesos Internos, Cliente y Financiera, todas conectadas por la lógica de causalidad y alineadas a los pilares C-I-D.</p>
+    </div>
+  </section>
+
+  <section id="actividades">
+    <div class="card">
+      <h2>Actividades Pedagógicas</h2>
+      <p>Desde el diseño de mapas estratégicos hasta dashboards digitales, los estudiantes aplican el BSC en escenarios simulados de seguridad contable.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 KAROL | Exposición Académica | Universidad en Contaduría Pública
+  </footer>
+
+</body>
+</html>
